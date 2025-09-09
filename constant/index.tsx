@@ -33,29 +33,7 @@ export const PORTABLE_TEXT_BLOCK = {
         ],
       },
       // {
-      //   type: "textColor",
-      // },
-      // {
-      //   name: "coloredText",
-      //   type: "object",
-      //   title: "Colored Text",
-      //   fields: [
-      //     {
-      //       name: "color",
-      //       type: "string",
-      //       title: "Color",
-      //       component: (props: any) => {
-      //         console.log({ props });
-      //         return <span style={{ color: "#0f0" }}>{props.children}</span>;
-      //       },
-      //       options: {
-      //         list: [
-      //           { title: "White", value: "#ffffff" },
-      //           { title: "Orange", value: "#F3C857" },
-      //         ],
-      //       },
-      //     },
-      //   ],
+      //   type: 'textColor',
       // },
     ],
   },
