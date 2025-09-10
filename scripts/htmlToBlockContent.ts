@@ -2,11 +2,10 @@ import {JSDOM} from 'jsdom'
 import {Schema} from '@sanity/schema'
 import blogPostType from '../schemaTypes/blogPostType'
 import {htmlToBlocks} from '@portabletext/block-tools'
-import localeString from '../schemaTypes/localeString'
 
 // Compile a minimal schema for CLI usage to avoid Studio-only builtin types
 const defaultSchema = Schema.compile({
-  types: [localeString, blogPostType],
+  types: [blogPostType],
 })
 const blockContentSchema = defaultSchema
   .get('blogPostType')
