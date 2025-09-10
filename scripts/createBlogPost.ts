@@ -40,7 +40,6 @@ export async function createBlogPostFromHtml({
   return createBlogPostFromPortableText({title, portableText, localeKey})
 }
 
-// Allow running as a script: node dist/migrations/createBlogPost.js "Title" "<p>html...</p>"
 if (require.main === module) {
   ;(async () => {
     const title = 'Test Blog'
